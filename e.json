@@ -3,16 +3,16 @@
     {
       "image_url": "https://raw.githubusercontent.com/Mijan40/FF-GEMS-BD/main/file_000000004d448211bb45ac4538b60a26.png",
       "open_browser": false,
-      "event_url": "https://yourdomain.com/event1"
+      "event_url": "https://ff.ct.ws/ad.html"
     },
     {
       "image_url": "https://raw.githubusercontent.com/Mijan40/FF-GEMS-BD/main/file_000000004d448211bb45ac4538b60a26.png",
       "open_browser": true,
-      "event_url": "https://example.com/event2"
+      "event_url": "https://ff.ct.ws/ad.html"
     },
     {
       "image_url": "https://raw.githubusercontent.com/Mijan40/FF-GEMS-BD/main/file_000000004d448211bb45ac4538b60a26.png",
       "open_browser": false,
-      "event_url": "https://yourdomain.com/event3"
+      "event_url": "https://ff.ct.ws/ad.html"
     }
   ]
