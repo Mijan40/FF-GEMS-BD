@@ -1,1 +1,18 @@
 
+[
+    {
+      "image_url": "https://yourdomain.com/images/event1.png",
+      "open_browser": false,
+      "event_url": "https://yourdomain.com/event1"
+    },
+    {
+      "image_url": "https://yourdomain.com/images/event2.png",
+      "open_browser": true,
+      "event_url": "https://example.com/event2"
+    },
+    {
+      "image_url": "https://yourdomain.com/images/event3.png",
+      "open_browser": false,
+      "event_url": "https://yourdomain.com/event3"
+    }
+  ]
