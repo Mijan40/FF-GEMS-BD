@@ -1,6 +1,6 @@
 {
     "app_version": "2.0",
-    "force_update": "YES",
+    "force_update": "NO",
     "maintenance": "NO",
     "maintenance_message": "FF Gems is currently under maintenance. Please try again later.",
     "update_message": "A new version of FF Gems is available. Please update your app.",
